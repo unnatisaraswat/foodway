@@ -1,0 +1,3 @@
+export default function FoodWayLogo({ className='h-8 w-8' }) {
+  return (<svg viewBox="0 0 48 48" className={className} aria-hidden="true"><defs><linearGradient id="fwg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#E23E22"/><stop offset="100%" stopColor="#F26B4F"/></linearGradient></defs><path d="M24 4c9.4 0 17 7.5 17 16.8C41 33 24 44 24 44S7 33 7 20.8C7 11.5 14.6 4 24 4Z" fill="url(#fwg)"/><path d="M18 15h3.2v7.4c0 1.2.7 1.9 1.8 1.9s1.8-.7 1.8-1.9V15H28v7.6c0 2.6-1.5 4.2-4 4.5V34h-3.2v-6.9c-2.5-.3-4-1.9-4-4.5V15Z" fill="#FBF7F0"/><circle cx="32" cy="18" r="3" fill="#FBF7F0"/></svg>)
+}
