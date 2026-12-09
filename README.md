@@ -1,3 +1,6 @@
+#FOODWAY
+
+[![Architecture diagram of unnatisaraswat/foodway](https://gitdiagram.com/unnatisaraswat/foodway/diagram.png)](https://gitdiagram.com/unnatisaraswat/foodway?utm_source=readme&utm_medium=picture)
 
 <img width="6465" height="9344" alt="diagram (1)" src="https://github.com/user-attachments/assets/a17d47db-f27d-419e-8a24-4bfcf36c962c" />
 
