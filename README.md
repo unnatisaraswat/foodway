@@ -1,6 +1,7 @@
-# FoodWay
 
-**Your City. Your Cravings. One Map.**
+<img width="6465" height="9344" alt="diagram (1)" src="https://github.com/user-attachments/assets/a17d47db-f27d-419e-8a24-4bfcf36c962c" />
+
+Your City. Your Cravings. One Map.
 
 FoodWay is a full-stack street-food discovery platform built with React, Vite, Tailwind CSS, Node.js, Express, MongoDB Atlas, Leaflet, and OpenStreetMap.
 
